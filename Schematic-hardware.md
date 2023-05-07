@@ -1,1 +1,0 @@
-(https://github.com/Electricaz/SWE-555-Project/blob/main/schematic-hardware.pdf)
