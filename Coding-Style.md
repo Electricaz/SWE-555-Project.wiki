@@ -1,4 +1,5 @@
 [Coding Style.pdf](https://github.com/Electricaz/SWE-555-Project/files/11486910/Coding.Style.pdf)
+Easier to follow Coding Style is in above link.
 
 **Abstract**
 
@@ -6,6 +7,7 @@ This document aims to provide an overview of the coding style and organization u
 It shows the coding conventions, maintaining a clear structure, and organizing code into logical sections. By adhering to these best practices, developers can create code that is easy to read, understand, and maintain.
 
 **Coding Style**
+
 The provided code adheres to a well-structured and organized coding style, which can be outlined as follows:
 1. Libraries are incorporated at the beginning of the code, with each library on a distinct line.
 2. Constants are designated using uppercase letters accompanied by underscores for separation.
