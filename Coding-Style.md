@@ -1,5 +1,7 @@
 [Coding Style.pdf](https://github.com/Electricaz/SWE-555-Project/files/11486910/Coding.Style.pdf)
-Abstract
+
+**Abstract**
+
 This document aims to provide an overview of the coding style and organization used in Arduino and ESP32 projects.
 It shows the coding conventions, maintaining a clear structure, and organizing code into logical sections. By adhering to these best practices, developers can create code that is easy to read, understand, and maintain.
 
