@@ -33,9 +33,7 @@ In the "Preferences" window, locate the "Additional Boards Manager URLs" field a
 * Install the libraries by clicking the "Install" button next to each library.
 
 ## Downloading the Fire Detection System Code:
-* Visit the GitHub repository for the fire detection system ([https://github.com/Electricaz/SWE-555-Project](https://github.com/Electricaz/SWE-555-Project))
-/
-[SWE-555-Project](https://github.com/Electricaz/SWE-555-Project)).
+* Visit the GitHub repository for the fire detection system [https://github.com/Electricaz/SWE-555-Project](https://github.com/Electricaz/SWE-555-Project)
 * Click on the "Code" button and select "Download ZIP" to download the project code as a ZIP file.
 * Extract the downloaded ZIP file to a convenient location on your computer.
 
