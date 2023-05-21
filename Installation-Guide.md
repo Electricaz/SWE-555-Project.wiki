@@ -14,6 +14,6 @@ The installation guide provides step-by-step instructions to help you set up and
 
 Follow these steps to install the fire detection system:
 ## Setting up the Hardware:
-a. Connect the temperature sensor to the ESP32 microcontroller using the appropriate pins. Ensure a secure and reliable connection.
-b. Connect the gas detector sensor to the ESP32 microcontroller using the designated pins. Double-check the connections to avoid any loose or incorrect wiring.
-c. Connect the power supply to the ESP32 microcontroller to provide the necessary power.
+* a. Connect the temperature sensor to the ESP32 microcontroller using the appropriate pins. Ensure a secure and reliable connection.
+* b. Connect the gas detector sensor to the ESP32 microcontroller using the designated pins. Double-check the connections to avoid any loose or incorrect wiring.
+* c. Connect the power supply to the ESP32 microcontroller to provide the necessary power.
