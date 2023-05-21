@@ -2,12 +2,12 @@
 
 Easier to follow Coding Style is in above link.
 
-**Abstract**
+## **Abstract**
 
 This document aims to provide an overview of the coding style and organization used in Arduino and ESP32 projects.
 It shows the coding conventions, maintaining a clear structure, and organizing code into logical sections. By adhering to these best practices, developers can create code that is easy to read, understand, and maintain.
 
-**Coding Style**
+## **Coding Style**
 
 The provided code adheres to a well-structured and organized coding style, which can be outlined as follows:
 1. Libraries are incorporated at the beginning of the code, with each library on a distinct line.
@@ -36,5 +36,5 @@ The provided code adheres to a well-structured and organized coding style, which
 24. Functions and variables exhibit appropriate scoping and visibility.
 25. The coding conventions specific to Arduino and ESP32 platforms are adhered to throughout the code.
 
-**Conclusion**
+## **Conclusion**
 In conclusion, adhering to a consistent coding style and following best practices in code organization are essential aspects of creating maintainable and understandable software. By implementing the guidelines outlined in this document, developers can ensure that their Arduino and ESP32 projects are not only efficient but also easily accessible to other team members.
