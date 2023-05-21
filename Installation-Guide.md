@@ -14,6 +14,15 @@ The installation guide provides step-by-step instructions to help you set up and
 
 Follow these steps to install the fire detection system:
 ## Setting up the Hardware:
-* a. Connect the temperature sensor to the ESP32 microcontroller using the appropriate pins. Ensure a secure and reliable connection.
-* b. Connect the gas detector sensor to the ESP32 microcontroller using the designated pins. Double-check the connections to avoid any loose or incorrect wiring.
-* c. Connect the power supply to the ESP32 microcontroller to provide the necessary power.
+* Connect the temperature sensor to the ESP32 microcontroller using the appropriate pins. Ensure a secure and reliable connection.
+* Connect the gas detector sensor to the ESP32 microcontroller using the designated pins. Double-check the connections to avoid any loose or incorrect wiring.
+* Connect the power supply to the ESP32 microcontroller to provide the necessary power.
+
+## Installing the Software:
+* Download and install the Arduino IDE from the official Arduino website (https://www.arduino.cc/en/software).
+* Open the Arduino IDE and navigate to "File" > "Preferences."
+In the "Preferences" window, locate the "Additional Boards Manager URLs" field and add the ESP32 board package URL: [Insert ESP32 board package URL]
+* Click "OK" to save the preferences.
+* Navigate to "Tools" > "Board" > "Boards Manager."
+* In the "Boards Manager" window, search for "ESP32" and install the ESP32 board package.
+* Once the installation is complete, select the appropriate ESP32 board from the "Tools" > "Board" menu.
