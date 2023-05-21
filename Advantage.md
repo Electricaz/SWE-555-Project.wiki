@@ -1,1 +1,0 @@
-The Fire Detection System is easy to install and use. The ESP 32 microcontroller is compact and can be mounted on walls or ceilings. The sensors are also small and can be placed in strategic locations to provide accurate readings. The system is powered by a battery or an external power source, making it suitable for use in areas without a power supply.
