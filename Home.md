@@ -1,4 +1,4 @@
-**Welcome ** to the SWE-555-Project wiki!
+ **Welcome ** to the SWE-555-Project wiki!
 This wiki is dedicated to providing an overview of the Fire Detection System project. The **Fire Detection System** is designed to detect fires using two sensors: 
 1. Temperature sensor 
 2. Gas detector
